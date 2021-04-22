@@ -1,1 +1,2 @@
 [**Home**](./home)
+[**Entities**](./entities/)
