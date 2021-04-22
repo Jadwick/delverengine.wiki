@@ -5,5 +5,8 @@
 ## Setting up Delver Engine
 * [**Build Instructions**](Build-Instructions) How to build Delver Engine from source.
 
+## Editing Game Files
+* [**Dat Files**](Dat-Files) Configuration files loaded by the engine 
+
 ## FAQ and Technical Information
 * [**Common Errors**](Common-Errors) Frequent error messages explained.
