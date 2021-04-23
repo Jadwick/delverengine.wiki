@@ -11,3 +11,6 @@ The `game.dat` file defines game properties and tells the engine to loads multip
 | playerJumpEnabled| Boolean | false | Is the player allowed to jump? |
 
 ## Level Schema
+
+
+## Examples
