@@ -11,7 +11,7 @@ The `game.dat` file defines game properties and tells the engine to loads multip
 | playerJumpEnabled| Boolean | false | Is the player allowed to jump? |
 
 ## Level Schema
-You need to define a whole [Level](https://github.com/Interrupt/delverengine/blob/master/Dungeoneer/src/com/interrupt/dungeoneer/game/Level.java) class 
+You need to define a whole [Level](https://github.com/Interrupt/delverengine/blob/master/Dungeoneer/src/com/interrupt/dungeoneer/game/Level.java) class in JSON. See the example below.
 
 ## Examples
 This is the Delver `game.dat` file.
