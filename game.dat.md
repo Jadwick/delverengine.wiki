@@ -64,3 +64,16 @@ This is the Delver `game.dat` file.
     "playerJumpEnabled": false
 }
 ```
+
+It is also possible to load multiple entity/monster/item data files by separating them with commas. The filepaths are prepended with `assets/data/`. The example below shows how to load multiple monster data files, even from different paths.
+```
+{
+    "$schema":"http://delverengine.com/jsonschema/current/dungeoneer/game/GameData.schema.json",
+    "entityDataFiles": ["entities.dat"],
+    "monsterDataFiles": ["monsters.dat", "monsters/monsters-cave.dat", "monsters/monsters-overworld.dat],
+    "itemDataFiles": ["items.dat"],
+    "playerDataFile": "player.dat",
+    "playerJumpEnabled": true
+}
+
+```
