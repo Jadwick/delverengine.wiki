@@ -1,4 +1,4 @@
-The `game.dat` file defines game properties and tells the engine to loads multiple other data files. 
+The `game.dat` file defines game properties and tells the engine to load multiple other data files. 
 | Name | Data Type | Defaults | Explanation |
 | --- | --- | --- | --- |
 | class | String| "com.interrupt.dungeoneer.game.GameData" | Fully-qualified Java class name |
