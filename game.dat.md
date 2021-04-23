@@ -8,7 +8,7 @@ The `game.dat` file defines game properties and tells the engine to load multipl
 | monsterDataFiles | String Array | "monsters.dat" | A comma separated list of filepaths to load monster data |
 | itemDataFiles | String Array | "items.dat" | A comma separated list of filepaths to load item data |
 | playerDataFile | String | "player.dat" | Filepath of player data |
-| playerJumpEnabled| Boolean | false | Is the player allowed to jump? |
+| playerJumpEnabled| Boolean | true | Is the player allowed to jump? |
 
 ## Level Schema
 You need to define a whole [Level](https://github.com/Interrupt/delverengine/blob/master/Dungeoneer/src/com/interrupt/dungeoneer/game/Level.java) class in JSON. See the example below.
