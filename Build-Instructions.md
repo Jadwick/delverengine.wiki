@@ -1,3 +1,4 @@
+You can also [setup Delver Engine without compiling.](Compile-free-Setup)
 ## The Quick Version
 * Install Java 8
   * Previous or later versions of Java may or may not work.
