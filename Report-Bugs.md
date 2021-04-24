@@ -1,5 +1,5 @@
 ## 1. Is it a question?
-For questions please first visit the [Official Delver Community Discord](https://discord.gg/gyhmH5f).
+For questions please first visit the [Priority Interrupt Discord](https://discord.gg/c6QfbSxPsh).
 
 ## 2. Create an issue.
 * Visit the issues tab on the repository and click the [New Issue](https://github.com/Interrupt/delverengine/issues/new) button.
